@@ -1,0 +1,13 @@
+# Training Parameters
+gamma: 0.99
+epsilon: 1.0
+epsilon_min: 0.01
+epsilon_decay: 0.995
+learning_rate: 0.001
+batch_size: 64
+memory_size: 10000
+target_update_frequency: 10
+episodes: 1000
+max_steps_per_episode: 500
+save_interval: 100
+checkpoint_path: "checkpoint_dqn.pth"

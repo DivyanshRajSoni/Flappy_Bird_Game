@@ -1,0 +1,6 @@
+gymnasium
+flappy-bird-gymnasium
+torch
+torchvision
+pyyaml
+numpy
